@@ -22,8 +22,8 @@ Desenvolvemos este projeto em **2024** como trabalho final da disciplina de **De
 
 1. Clone o repositório:
 ```js
-   git clone https://github.com/LucasLuidy/Conversor-de-moedas.git
-   cd Conversor-de-moedas
+   git clone https://github.com/LucasLuidy/conversor-de-moedas.git
+   cd conversor-de-moedas
 ```
 2. No arquivo **script.js**, substitua o valor da constante apiKey pela sua chave da ExchangeRate-API:
 ```js
